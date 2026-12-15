@@ -1,6 +1,6 @@
 # Randomize Interloper Rare Spawns
 
-⚠️ This is a TLD Community Mod, which may or may not be maintained in the future. ⚠️ 
+ℹ️ This is a TLD Community Mod, which may or may not be maintained in the future. ℹ️ 
 
 ⚠️ **Note: DO NOT use with existing saves. It will probably delete your rare items.** ⚠️
 
